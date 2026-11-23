@@ -207,14 +207,19 @@
     <heading>项目经历</heading>
     <table width="100%" cellpadding="0" style="table-layout: fixed; border-spacing: 0;"><tbody>
       <tr><td width="70%" valign="top">
-        <br><b>一般凸正则化下非高斯经验风险最小化（ERM）的渐近单样本代理模型</b> <a href="https://raw.githubusercontent.com/ZHANGTianjian09/non-gaussian-erm/main/paper.pdf" target="_blank" rel="noopener" style="white-space:nowrap;">[链接]</a>
+        <br><b>一般凸正则化下非高斯经验风险最小化（ERM）的渐近单样本代理模型</b> <a href="https://arxiv.org/pdf/2611.27754v1" target="_blank" rel="noopener" style="white-space:nowrap;">[链接]</a>
         <ul>
-          <li>研究具有相关非高斯特征和凸正则化的高维ERM（例如带伪Huber损失的ℓ<sub>1</sub>正则化）</li>
-          <li>构造具有渐近均值和预测方差转移性质的单样本代理模型；推导渐近预测分布及分类误差表达式</li>
-          <li>结合腔体Hamilton–Jacobi插值、留一法分析和凸响应微积分，处理非光滑惩罚项</li>
-          <li>在代理模型中保留特征与标签的分布信息，解释预测与变量选择中高斯普适性的失效</li>
+          <li>研究特征可相关的高维非高斯 ERM，涵盖非光滑惩罚及投影满足反集中条件时的纯 Lasso</li>
+          <li>在庞加莱不等式条件下证明测试得分波动的高斯近似，并推导测试得分分布与分类风险</li>
+          <li>通过腔体 Hamilton–Jacobi 插值匹配归一化均值和预测方差，无需对惩罚项求导</li>
+          <li>用特征与标签的联合分布校准单样本代理，说明仅匹配协方差可能遗漏预测信息</li>
         </ul>
-      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;"><a href="images/erm-marginal.png" target="_blank" rel="noopener"><img src="images/erm-marginal.png" alt="erm-marginal" style="display:block;width:80%;height:auto;margin:0 auto 14px;"></a><a href="images/erm-score.png" target="_blank" rel="noopener"><img src="images/erm-score.png" alt="erm-score" style="display:block;width:80%;height:auto;margin:0 auto 14px;"></a></td></tr>
+      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;">
+        <figure style="margin:0;">
+          <a href="images/erm-v1-figure2.png" target="_blank" rel="noopener"><img src="images/erm-v1-figure2.png" alt="钻石数据集上的分类误差与测试得分分布" style="display:block;width:100%;height:auto;"></a>
+          <figcaption style="margin-top:6px;text-align:center;">arXiv v1 图 2 · 钻石分类实验</figcaption>
+        </figure>
+      </td></tr>
       <tr><td width="70%" valign="top">
         <br><b>幂次调节近端采样算法</b>
         <ul>

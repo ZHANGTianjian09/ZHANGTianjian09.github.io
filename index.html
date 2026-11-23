@@ -207,14 +207,19 @@
     <heading>Projects</heading>
     <table width="100%" cellpadding="0" style="table-layout: fixed; border-spacing: 0;"><tbody>
       <tr><td width="70%" valign="top">
-        <br><b>An Asymptotic One-Sample Surrogate for Non-Gaussian Empirical Risk Minimization (ERM) with General Convex Regularization</b> <a href="https://raw.githubusercontent.com/ZHANGTianjian09/non-gaussian-erm/main/paper.pdf" target="_blank" rel="noopener" style="white-space:nowrap;">[link]</a>
+        <br><b>An Asymptotic One-Sample Surrogate for Non-Gaussian Empirical Risk Minimization (ERM) with General Convex Regularization</b> <a href="https://arxiv.org/pdf/2611.27754v1" target="_blank" rel="noopener" style="white-space:nowrap;">[link]</a>
         <ul>
-          <li>Studied high-dimensional ERM with correlated, non-Gaussian features and convex regularization (e.g., ℓ<sub>1</sub> regularization with pseudo-Huber loss)</li>
-          <li>Constructed a one-sample surrogate with asymptotic mean and prediction-variance transfer; derived asymptotic prediction laws and expressions for classification error</li>
-          <li>Combined cavity Hamilton–Jacobi interpolation, leave-one-out analysis, and convex response calculus to handle nonsmooth penalties</li>
-          <li>Retained feature–label distributional information in the surrogate, explaining the breakdown of Gaussian universality in prediction and variable selection</li>
+          <li>Studied high-dimensional ERM with dependent non-Gaussian features, covering nonsmooth penalties and pure Lasso under projection anti-concentration</li>
+          <li>Proved a Gaussian approximation for fresh-score fluctuations under a Poincaré inequality and derived test-score laws and classification risks</li>
+          <li>Used cavity Hamilton–Jacobi interpolation to match normalized means and prediction variances without differentiating the penalty</li>
+          <li>Calibrated a surrogate driven by one Gaussian vector to the joint feature–label law, showing why matching covariances can miss predictive effects</li>
         </ul>
-      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;"><a href="images/erm-marginal.png" target="_blank" rel="noopener"><img src="images/erm-marginal.png" alt="erm-marginal" style="display:block;width:80%;height:auto;margin:0 auto 14px;"></a><a href="images/erm-score.png" target="_blank" rel="noopener"><img src="images/erm-score.png" alt="erm-score" style="display:block;width:80%;height:auto;margin:0 auto 14px;"></a></td></tr>
+      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;">
+        <figure style="margin:0;">
+          <a href="images/erm-v1-figure2.png" target="_blank" rel="noopener"><img src="images/erm-v1-figure2.png" alt="Classification error and fresh-score distributions on the diamonds dataset" style="display:block;width:100%;height:auto;"></a>
+          <figcaption style="margin-top:6px;text-align:center;">arXiv v1, Fig. 2 · Diamonds classification</figcaption>
+        </figure>
+      </td></tr>
       <tr><td width="70%" valign="top">
         <br><b>Tempered Proximal Sampling Algorithms</b>
         <ul>
