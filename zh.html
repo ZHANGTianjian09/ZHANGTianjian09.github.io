@@ -220,13 +220,15 @@
         </figure>
       </td></tr>
       <tr><td width="70%" valign="top">
-        <br><b>幂次调节近端采样算法</b>
+        <br><b>高维 MCMC 的混合瓶颈与极坐标采样</b>
         <ul>
-          <li>开发幂次调节近端Langevin采样器，结合隐式漂移更新与状态相关的高斯噪声，稳定超线性动力学并改善对重尾分布的探索</li>
-          <li>在尾部增长条件下建立几何遍历性，涵盖非幂次调节近端采样不具备几何遍历性的多项式尾目标分布</li>
-          <li>将幂次调节Langevin动力学表述为加权Wasserstein几何中的梯度流，为收敛性和离散化误差分析提供变分框架</li>
+          <li>建立马尔可夫核的一般理论，推导先进采样器在尺度混合 HSV 分布上的维度相关混合时间上下界</li>
+          <li>提出 Polar 方法，并证明在正则条件下，热启动混合时间不随维度增长</li>
+          <li>用 Polar 方法采样 MNIST 贝叶斯神经网络的条件后验（posteriorDB），并通过采样随机波动率模型的后验（Inference Gym）估计标普 500 下行风险</li>
         </ul>
-      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;"><a href="images/proximal-v2.svg" target="_blank" rel="noopener"><img src="images/proximal-v2.svg" alt="proximal" style="display:block;width:100%;height:auto;margin-bottom:14px;"></a></td></tr>
+      </td><td width="30%" valign="top" style="padding:18px 0 18px 20px;box-sizing:border-box;">
+        <a href="images/high-dimensional-mcmc-stacked.png" target="_blank" rel="noopener"><img src="images/high-dimensional-mcmc-stacked.png" width="1035" height="1389" alt="上图为二维偏斜 Student t 分布，下图比较七种 MCMC 采样器在不同维度下运行 500 步后的混合表现" style="display:block;width:100%;height:auto;margin-bottom:14px;"></a>
+      </td></tr>
       <tr><td width="70%" valign="top">
         <br><b>基于深度学习的人体动作相似度评估框架</b>
         <ul>
