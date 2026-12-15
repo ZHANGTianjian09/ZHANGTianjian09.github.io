@@ -257,7 +257,11 @@
     <table width="100%" cellpadding="0" style="table-layout: fixed; border-spacing: 0;"><tbody>
       <tr><td width="100%" valign="top">
         <br><b>递归自我改进（RSI）的单步模型</b>
-        <a href="images/rsi.svg" target="_blank" rel="noopener"><img src="images/rsi.svg" width="860" height="292" alt="教师模型为新样本生成伪标签，学生模型在更大的函数类中训练。什么条件下学生的真实泛化风险严格低于教师？缩放定律：每一轮都能降低泛化风险吗？其极限是多少？" style="display:block;width:100%;height:auto;margin-top:8px;"></a>
+        <a href="images/rsi.svg?v=a508bb6714" target="_blank" rel="noopener"><img src="images/rsi.svg?v=a508bb6714" width="860" height="244" alt="教师模型为新样本生成伪标签，学生模型在更大的函数类中训练。两个模型在同一分布的新样本上比较测试误差。" style="display:block;width:100%;height:auto;margin-top:8px;"></a>
+        <ul>
+          <li>在什么条件下，用教师模型生成的伪标签训练容量更大的学生模型，能使真实泛化风险严格下降（<span style="white-space:nowrap;">ℛ₁ &lt; ℛ₀</span>）？</li>
+          <li>缩放定律：泛化风险能否逐轮下降？其极限是多少？</li>
+        </ul>
       </td></tr>
     </tbody></table>
   </td></tr></table>
