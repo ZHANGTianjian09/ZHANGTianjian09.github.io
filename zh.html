@@ -105,6 +105,21 @@
       margin-bottom:2px; 
       padding-left:18px; 
     }
+    @font-face {
+      font-family: "RSI Math";
+      src: url("fonts/stix-two-math-risk.woff") format("woff");
+      font-display: swap;
+    }
+    .rsi-risk {
+      font-family: "RSI Math", "STIX Two Math", math, serif;
+      font-size: 1em;
+      line-height: 1;
+      white-space: nowrap;
+      word-spacing: .043em;
+      text-rendering: geometricPrecision;
+      -webkit-font-smoothing: antialiased;
+    }
+    .rsi-risk sub { font-size: 70%; vertical-align: -.3em; margin-right: .051em; line-height: 0; }
     .teaching-content { width: 100%; }
     .teaching-content p { margin: 16px 0 0; font-size: inherit; }
     .teaching-content ul { margin-top: 0; padding-left: 18px; }
@@ -259,7 +274,7 @@
         <br><b>递归自我改进（RSI）的单步模型</b>
         <a href="images/rsi.svg?v=a508bb6714" target="_blank" rel="noopener"><img src="images/rsi.svg?v=a508bb6714" width="860" height="244" alt="教师模型为新样本生成伪标签，学生模型在更大的函数类中训练。两个模型在同一分布的新样本上比较测试误差。" style="display:block;width:100%;height:auto;margin-top:8px;"></a>
         <ul>
-          <li>在什么条件下，用教师模型生成的伪标签训练容量更大的学生模型，能使真实泛化风险严格下降（<span style="white-space:nowrap;">ℛ₁ &lt; ℛ₀</span>）？</li>
+          <li>在什么条件下，用教师模型生成的伪标签训练容量更大的学生模型，能使真实泛化风险严格下降（<span class="rsi-risk">ℛ<sub>1</sub> &lt; ℛ<sub>0</sub></span>）？</li>
           <li>缩放定律：泛化风险能否逐轮下降？其极限是多少？</li>
         </ul>
       </td></tr>

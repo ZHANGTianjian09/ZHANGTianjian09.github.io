@@ -105,6 +105,21 @@
       margin-bottom:2px; 
       padding-left:18px; 
     }
+    @font-face {
+      font-family: "RSI Math";
+      src: url("fonts/stix-two-math-risk.woff") format("woff");
+      font-display: swap;
+    }
+    .rsi-risk {
+      font-family: "RSI Math", "STIX Two Math", math, serif;
+      font-size: 1em;
+      line-height: 1;
+      white-space: nowrap;
+      word-spacing: .043em;
+      text-rendering: geometricPrecision;
+      -webkit-font-smoothing: antialiased;
+    }
+    .rsi-risk sub { font-size: 70%; vertical-align: -.3em; margin-right: .051em; line-height: 0; }
     .teaching-content { width: 100%; }
     .teaching-content p { margin: 16px 0 0; font-size: inherit; }
     .teaching-content ul { margin-top: 0; padding-left: 18px; }
@@ -259,7 +274,7 @@
         <br><b>A one-step model of recursive self-improvement (RSI)</b>
         <a href="images/rsi.svg?v=a508bb6714" target="_blank" rel="noopener"><img src="images/rsi.svg?v=a508bb6714" width="860" height="244" alt="A teacher assigns pseudo-labels to fresh inputs. A student learns from those labels in a larger function class. Both models are evaluated on fresh labeled data." style="display:block;width:100%;height:auto;margin-top:8px;"></a>
         <ul>
-          <li>When does training a higher-capacity student on its teacher’s pseudo-labels strictly reduce generalization risk (<span style="white-space:nowrap;">ℛ₁ &lt; ℛ₀</span>)?</li>
+          <li>When does training a higher-capacity student on its teacher’s pseudo-labels strictly reduce generalization risk (<span class="rsi-risk">ℛ<sub>1</sub> &lt; ℛ<sub>0</sub></span>)?</li>
           <li>Scaling law: Can risk decrease with each round, and what is its limit?</li>
         </ul>
       </td></tr>
