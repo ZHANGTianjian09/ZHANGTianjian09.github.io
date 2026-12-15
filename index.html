@@ -120,6 +120,30 @@
       -webkit-font-smoothing: antialiased;
     }
     .rsi-risk sub { font-size: 70%; vertical-align: -.3em; margin-right: .051em; line-height: 0; }
+    @font-face {
+      font-family: "CGMT Math";
+      src: url("fonts/stix-two-math-cgmt.woff") format("woff");
+      font-display: swap;
+    }
+    .cgmt math {
+      font-family: "CGMT Math", "STIX Two Math", math, serif;
+      font-size: 1.08em;
+      text-rendering: geometricPrecision;
+    }
+    .cgmt li { line-height: 1.45; }
+    .cgmt li + li { margin-top: 4px; }
+    .cgmt-problems {
+      display: grid;
+      grid-template-columns: repeat(4, max-content);
+      align-items: center;
+      justify-content: center;
+      gap: 10px 8px;
+      margin: 11px 0 13px;
+    }
+    .cgmt-problems math { font-size: 16px; }
+    .cgmt-problems math:nth-child(4n+2) { justify-self: end; }
+    .cgmt-problems math:nth-child(4n) { justify-self: start; }
+    .cgmt-problems span { margin-right: 12px; }
     .teaching-content { width: 100%; }
     .teaching-content p { margin: 16px 0 0; font-size: inherit; }
     .teaching-content ul { margin-top: 0; padding-left: 18px; }
@@ -276,6 +300,19 @@
         <ul>
           <li>When does training a higher-capacity student on its teacher’s pseudo-labels strictly reduce generalization risk (<span class="rsi-risk">ℛ<sub>1</sub> &lt; ℛ<sub>0</sub></span>)?</li>
           <li>Scaling law: Can risk decrease with each round, and what is its limit?</li>
+        </ul>
+      </td></tr>
+      <tr id="non-gaussian-cgmt"><td class="cgmt" width="100%" valign="top">
+        <br><b>Extending the Convex Gaussian Min–Max Theorem (CGMT) to non-Gaussian designs</b>
+        <ul>
+          <li>Let <math><mi>X</mi><mo>=</mo><mo stretchy="false">[</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">]</mo><mo>∈</mo><msup><mi>ℝ</mi><mrow><mi>p</mi><mo>×</mo><mi>n</mi></mrow></msup></math>, <math><mi>y</mi><mo>=</mo><mrow><mo stretchy="false">(</mo><msub><mi>y</mi><mn>1</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">)</mo></mrow></math> and <math><mi>p</mi><mo lspace="0" rspace="0">/</mo><mi>n</mi><mo>→</mo><mi>δ</mi><mo>∈</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mo>∞</mo><mo stretchy="false">)</mo></mrow></math>. Assume the i.i.d. pairs <math><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></math> satisfy a dimension-free Poincaré inequality. Let <math><mi>x</mi></math> be an independent copy of the non-Gaussian vector <math><msub><mi>x</mi><mn>1</mn></msub></math>, with <math><mrow><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo><mi>𝔼</mi><mi>x</mi><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo></mrow><mo>=</mo><mrow><mi>O</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></math> and <math><msub><mi>C</mi><mi>x</mi></msub><mo>=</mo><mrow><mi>Cov</mi><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></math>. Fix <math><mi>μ</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>p</mi></msup></math> and draw <math><mi>g</mi><mo>∼</mo><mrow><mi>𝒩</mi><mrow><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><msub><mi>I</mi><mi>n</mi></msub><mo stretchy="false">)</mo></mrow></mrow></math> independently of <math><mrow><mi>X</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>x</mi></mrow></math>.</li>
+          <li>Let <math><msub><mi>C</mi><mn>1</mn></msub><mo>⊂</mo><msup><mi>ℝ</mi><mi>p</mi></msup></math> and <math><msub><mi>C</mi><mn>2</mn></msub><mo>⊂</mo><msup><mi>ℝ</mi><mi>n</mi></msup></math> be compact and convex, and let <math><msub><mi>ψ</mi><mi>y</mi></msub></math> be convex–concave. Compare the primary and auxiliary optimization problems in <a href="https://arxiv.org/pdf/2604.03146v4#page=6" target="_blank" rel="noopener">Yaakoubi et al., Claim 4.1</a>.
+            <div class="cgmt-problems">
+              <span>(PO)</span> <math><mrow><msub><mi mathvariant="normal">Φ</mi><mi>n</mi></msub><mrow><mo stretchy="false">(</mo><mi>X</mi><mo stretchy="false">)</mo></mrow></mrow></math> <math><mo>=</mo></math> <math display="block"><munder><mo movablelimits="false">min</mo><mrow><mi>θ</mi><mo>∈</mo><msub><mi>C</mi><mn>1</mn></msub></mrow></munder><munder><mo movablelimits="false">max</mo><mrow><mi>w</mi><mo>∈</mo><msub><mi>C</mi><mn>2</mn></msub></mrow></munder><mrow><mo>{</mo><msup><mrow><mrow><mo stretchy="false">(</mo><mi>θ</mi><mo>+</mo><mi>μ</mi><mo stretchy="false">)</mo></mrow></mrow><mo>⊤</mo></msup><mi>X</mi><mi>w</mi><mo>+</mo><mrow><msub><mi>ψ</mi><mi>y</mi></msub><mrow><mo stretchy="false">(</mo><mi>θ</mi><mo>,</mo><mi>w</mi><mo stretchy="false">)</mo></mrow></mrow><mo>}</mo></mrow></math>
+              <span>(AO)</span> <math><mrow><msub><mi>ϕ</mi><mi>n</mi></msub><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>g</mi><mo stretchy="false">)</mo></mrow></mrow></math> <math><mo>=</mo></math> <math display="block"><munder><mo movablelimits="false">min</mo><mrow><mi>θ</mi><mo>∈</mo><msub><mi>C</mi><mn>1</mn></msub></mrow></munder><munder><mo movablelimits="false">max</mo><mrow><mi>w</mi><mo>∈</mo><msub><mi>C</mi><mn>2</mn></msub></mrow></munder><mrow><mo>{</mo><msup><mi>w</mi><mo>⊤</mo></msup><mi>g</mi><mspace width="0.16em"/><mrow><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo><msubsup><mi>C</mi><mi>x</mi><mrow><mn>1</mn><mo lspace="0" rspace="0">/</mo><mn>2</mn></mrow></msubsup><mi>θ</mi><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo></mrow><mo>+</mo><mrow><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo><mi>w</mi><mo fence="true" stretchy="false" lspace="0" rspace="0">‖</mo></mrow><mspace width="0.16em"/><msup><mi>θ</mi><mo>⊤</mo></msup><mi>x</mi><mo>+</mo><mrow><mo stretchy="false">(</mo><msup><mi>μ</mi><mo>⊤</mo></msup><mi>x</mi><mo stretchy="false">)</mo></mrow><mspace width="0.16em"/><msup><mi>𝟏</mi><mo>⊤</mo></msup><mi>w</mi><mo>+</mo><mrow><msub><mi>ψ</mi><mi>y</mi></msub><mrow><mo stretchy="false">(</mo><mi>θ</mi><mo>,</mo><mi>w</mi><mo stretchy="false">)</mo></mrow></mrow><mo>}</mo></mrow></math>
+            </div>
+          </li>
+          <li>What additional assumptions and scaling ensure that <math><mrow><msub><mi mathvariant="normal">Φ</mi><mi>n</mi></msub><mrow><mo stretchy="false">(</mo><mi>X</mi><mo stretchy="false">)</mo></mrow></mrow><mo>−</mo><mrow><msub><mi>ϕ</mi><mi>n</mi></msub><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>g</mi><mo stretchy="false">)</mo></mrow></mrow><mover accent="true"><mo stretchy="false">⟶</mo><mi mathsize="70%">ℙ</mi></mover><mn>0</mn></math> as <math><mi>n</mi><mo>→</mo><mo>∞</mo></math>?</li>
         </ul>
       </td></tr>
     </tbody></table>
